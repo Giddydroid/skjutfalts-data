@@ -1,6 +1,6 @@
 # Avlysningstider för svenska skjut- och övningsfält
 
-Datafilerna som appen Skjutfältskoll läser. De uppdateras automatiskt fyra gånger om dagen.
+Datafilerna som appen Skjutfältskoll läser. De uppdateras automatiskt flera gånger om dagen.
 
 - `avlysningar.json`: avlysningar, tolkade ur Försvarsmaktens anslag. Tiderna är svensk tid.
 - `granser.json`: ungefärliga gränser för fälten (GeoJSON).
