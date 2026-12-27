@@ -1,6 +1,6 @@
 # Hämtningen
 
-Senast: 2026-12-27T08:34:12Z  
+Senast: 2026-12-27T16:21:11Z  
 Fält: 87  
 Anslag: 141, varav 140 lästa utan problem  
 Kommande avlysningar: 146
