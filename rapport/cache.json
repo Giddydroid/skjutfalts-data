@@ -1,0 +1,4686 @@
+{
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/blekinge/skjutvarning-blekinge-ovningsfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a40fc04a52\"",
+  "andrad": "Tue, 01 Dec 2026 14:55:53 GMT",
+  "sha256": "9bcc054e72a2810c1ee955e0573cf792e2dc47fc83b7c90548e3f9ad67b22b6b",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-09T07:00:00",
+     "2026-12-09T17:00:00",
+     "Grebbegården",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2026-12-10T07:00:00",
+     "2026-12-10T17:00:00",
+     "Grebbegården",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2026-12-10T07:00:00",
+     "2026-12-11T07:00:00",
+     "Karlskrona inre öar",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2026-12-11T07:00:00",
+     "2026-12-12T00:00:00",
+     "Killrberget",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2026-12-12T00:00:00",
+     "2026-12-14T12:00:00",
+     "Killeberget",
+     "ovning",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/blekinge/skjutvarning-blekinge-ovningsfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbbac7ee5c9\"",
+  "andrad": "Mon, 14 Dec 2026 11:10:06 GMT",
+  "sha256": "34d780d8191ea5fe6aca21ef4ed27cca244ff03d93c7c1ca2c1dd5342619bf37",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/blekinge/skjutvarning-blekinge-ovningsfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc480c754b\"",
+  "andrad": "Mon, 14 Dec 2026 11:14:27 GMT",
+  "sha256": "d77bd0db6111f54370c9afa47a5ea95447c7bfc312b675a522d03bcd52515bbd",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/blekinge/skjutvarning-blekinge-ovningsfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc480c4edd\"",
+  "andrad": "Mon, 14 Dec 2026 11:14:27 GMT",
+  "sha256": "7bf1c30314b7575be29642abe777abc8b0d3b7f323b3e2d0115d1035c9fbea6a",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-20T07:00:00",
+     "2027-01-20T17:00:00",
+     "Killeberget",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T07:00:00",
+     "2027-01-21T17:00:00",
+     "Killeberget",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-26T07:00:00",
+     "2027-01-26T17:00:00",
+     "K-na inre öar, Pottneholmen, Äspeskär",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-27T07:00:00",
+     "2027-01-27T17:00:00",
+     "K-na inre öar, Pottneholmen, Äspeskär",
+     "ovning",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/arvidsjaurs-skjutfalt/tilltradesforbud-r74-arvidsjaur-v51-v01-2026-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8164cdc47a79\"",
+  "andrad": "Tue, 01 Dec 2026 07:23:04 GMT",
+  "sha256": "5f6ca10214183444af82ccebb304041e82b2230f5947a36cddf0facec0a48b95",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/arvidsjaurs-skjutfalt/tilltradesforbud-r74-arvidsjaur-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8164a1aa2eb1\"",
+  "andrad": "Tue, 01 Dec 2026 07:21:50 GMT",
+  "sha256": "c25a8e04b9bef8f7c9864c5d84fd97da466efa76403ab51f978472c13a53bfa1",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-11T08:30:00",
+     "2027-01-11T16:30:00",
+     "Drönare (UAV), luftområde R74A",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-11T08:30:00",
+     "2027-01-11T16:30:00",
+     "Drönare (UAV), luftområde R74B",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T08:30:00",
+     "2027-01-12T16:30:00",
+     "Drönare (UAV), luftområde R74A",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T08:30:00",
+     "2027-01-12T16:30:00",
+     "Drönare (UAV), luftområde R74B",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T09:00:00",
+     "2027-01-12T16:00:00",
+     "Område 1",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T08:30:00",
+     "2027-01-13T16:30:00",
+     "Drönare (UAV), luftområde R74A",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T08:30:00",
+     "2027-01-13T16:30:00",
+     "Drönare (UAV), luftområde R74B",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T08:30:00",
+     "2027-01-14T16:30:00",
+     "Drönare (UAV), luftområde R74A",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T08:30:00",
+     "2027-01-14T16:30:00",
+     "Drönare (UAV), luftområde R74B",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T08:30:00",
+     "2027-01-15T16:30:00",
+     "Drönare (UAV), luftområde R74A",
+     "ovning",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T08:30:00",
+     "2027-01-15T16:30:00",
+     "Drönare (UAV), luftområde R74B",
+     "ovning",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/asko-skjutfalt/tilltradesforbud_asko_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb614ac41bbb4\"",
+  "andrad": "Tue, 17 Mar 2026 13:48:02 GMT",
+  "sha256": "8f657294703f1fee8effe4c09c043de2ef3503250e5dd3a03c88729e95ebca2b",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "Observera att permanent tillträdesförbud råder på markerade områden utom Kolguskär"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/berga-skjutfalt/tilltradesforbud-berga-v50-2026-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87da559d3626\"",
+  "andrad": "Wed, 09 Dec 2026 12:39:30 GMT",
+  "sha256": "895a1a5637a3f48127cac94bd09755b5bb79e874130429d5be50120b1ff4472f",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bjorka-ovningsfalt/tilltradesforbud-bjorka-ovningsfalt-v49-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd776da85040de\"",
+  "andrad": "Wed, 18 Nov 2026 15:01:15 GMT",
+  "sha256": "131482c4d9977427060ca79b1abcebc37cc4225bda44062665ecb9bd14503a72",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-01T09:00:00",
+     "2026-12-01T16:00:00",
+     "5–6",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-02T08:00:00",
+     "2026-12-02T16:00:00",
+     "1–3, 5–6",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-03T08:00:00",
+     "2026-12-03T16:00:00",
+     "1–3, 5–6",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bjorka-ovningsfalt/andring-1-tilltradesforbud-bjorka-ovningsfalt-v1-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8c77a9467c86\"",
+  "andrad": "Tue, 15 Dec 2026 09:35:46 GMT",
+  "sha256": "c8deb12e6c9016fb1396b3af4ae2ca4253d1641c15cd41f5a29347089815d564",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T15:00:00",
+     "2027-01-18T00:00:00",
+     "1–6",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-27T07:00:00",
+     "1–6",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-28T00:00:00",
+     "2027-01-29T22:00:00",
+     "1–6",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [
+    "2026-01-12 står i ett anslag för 2027: året rättat till 2027-01-12",
+    "2026-01-13 står i ett anslag för 2027: året rättat till 2027-01-13",
+    "2026-01-14 står i ett anslag för 2027: året rättat till 2027-01-14",
+    "2026-01-15 står i ett anslag för 2027: året rättat till 2027-01-15",
+    "2026-01-16 står i ett anslag för 2027: året rättat till 2027-01-16",
+    "2026-01-17 står i ett anslag för 2027: året rättat till 2027-01-17"
+   ],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-kustrask-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca86464977\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:15 GMT",
+  "sha256": "6a16eb3d1e5eb7c89db16e570b6f77ca7845237510f55eb81050d10e3f93f254",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-hedenbasen-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca880ca09a\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:18 GMT",
+  "sha256": "149fe16406f016a9e200a19c1b3e97288879a8da42ad8c827fa87e4db2775a51",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-boden-sodra-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca82abc603\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:09 GMT",
+  "sha256": "eb68226d002dd1f516b6c73e7e4cfbcd7505bb05e07b40760a7c8fc98f0e0d3b",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-14T07:00:00",
+     "2026-12-15T10:00:00",
+     "1a, 1b, 2, 3, 5, 6",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-kustrask-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca8b9b209f\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:24 GMT",
+  "sha256": "28df39eefc318606d4b18c43a9b98e8f0b729118461ba6f3db2d3a401e35abe3",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-hedenbasen-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca8d6176c7\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:27 GMT",
+  "sha256": "ec1fac40b52ebcf230a546422c4d0b7a9e514b0526f770e90f0543ed31e7b0a8",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-boden-sodra-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83ca89d2e0bf\"",
+  "andrad": "Fri, 04 Dec 2026 08:36:21 GMT",
+  "sha256": "4e40f766dfa46acf724f0f05fc708f5920c1b70ca00d5b19391f9c609b163c90",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-kustrask-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945cb74872f\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:15 GMT",
+  "sha256": "51a36bc41293da4c9ceb2a74abd91e8d4797ca8f3758eeb8c48e139ac0bb1342",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-hedenbasen-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945cca539d2\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:17 GMT",
+  "sha256": "f0eead4460d1e041725e8201c8a81cce8000be1d89fe54db2115263dc3610710",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-boden-sodra-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945c9ae5851\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:12 GMT",
+  "sha256": "ac11fd010c30790d0341995163ae145effdf96025d9e02f9cb8d183071f7c985",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-kustrask-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d031d0a6\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:23 GMT",
+  "sha256": "01bb5e0cb92652ed135bc475bb4754c28d75d88ea0c9e4517bf386893e3e4495",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-hedenbasen-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d20608c1\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:26 GMT",
+  "sha256": "7fe549c15093cc19003a399137d84f6012dc4922e8113a440a51c7d6a26b1628",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-boden-sodra-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945ce6b9eca\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:20 GMT",
+  "sha256": "0c161eb154932354d72a1e6925ab38feae85050db412c6a668458a784f01421a",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-kustrask-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d4fd5da2\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:31 GMT",
+  "sha256": "84f0f778ebd883b36bfcdf160e24e5766ecfaa8c11c319e1c737bc981c441120",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-11T07:00:00",
+     "2027-01-15T09:00:00",
+     "1–4",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-hedenbasen-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d6c34a2a\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:34 GMT",
+  "sha256": "34f0f2acaba4ff9c0e412d32c2bc3a3f4819ec7e96a6c1197933c9aa3607b235",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-13T07:00:00",
+     "2027-01-15T16:00:00",
+     "2, 3",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/tilltradesforbud-boden-sodra-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d3371a5d\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:28 GMT",
+  "sha256": "563cbe1e673febe7510ebb206bdf524298466f16ce7544e208f90eac9f97910c",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T07:00:00",
+     "2027-01-14T07:00:00",
+     "5–8",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T07:00:00",
+     "2027-01-13T16:00:00",
+     "1b, 1c",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T07:00:00",
+     "2027-01-15T09:00:00",
+     "5–11",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T07:00:00",
+     "2027-01-15T16:00:00",
+     "1a, 1b, 2, 3, 5, 9–11",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T16:00:00",
+     "2027-01-18T00:00:00",
+     "1a, 1b, 2, 3, 5",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bodens-sodra-hedenbasen-och-kustrask/okad-risk-for-buller-pa-boden-sodra-skjutfalt-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8945d7f3738c\"",
+  "andrad": "Fri, 11 Dec 2026 08:01:36 GMT",
+  "sha256": "bfe573e70acf60083e1d38531a2bcec103cf68b99961a387b9cb7b1a8de14d17",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-13T10:00:00",
+     "2027-01-13T15:00:00",
+     "",
+     "buller",
+     true,
+     ""
+    ],
+    [
+     "2027-01-14T09:00:00",
+     "2027-01-14T15:00:00",
+     "",
+     "buller",
+     true,
+     ""
+    ],
+    [
+     "2027-01-15T09:00:00",
+     "2027-01-15T15:00:00",
+     "",
+     "buller",
+     true,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "buller"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bollo/skjutvarning-bollo-skjutfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a3cd9b331f\"",
+  "andrad": "Tue, 01 Dec 2026 14:54:02 GMT",
+  "sha256": "154d37571fa8b06bc8fcb7b566ace58e26eb8b2536cad030496e2af09c880d15",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bollo/skjutvarning-bollo-skjutfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbb9cffa020\"",
+  "andrad": "Mon, 14 Dec 2026 11:09:40 GMT",
+  "sha256": "1f1a8b5d0e9c5e820ad25fa94f702d63327058a02fd6730ee700d837b1d7860e",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bollo/skjutvarning-bollo-skjutfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc61ada11f\"",
+  "andrad": "Mon, 14 Dec 2026 11:15:10 GMT",
+  "sha256": "492d7a4c051d14d375245c7a042e44e0f159ec1ff842184f048cc58343aa3a44",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/bollo/skjutvarning-bollo-skjutfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc61ada120\"",
+  "andrad": "Mon, 14 Dec 2026 11:15:10 GMT",
+  "sha256": "549570a94c95c04f1f035b3438404216f1ef120ca5038a0b72fe5a555776a8db",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/dagsadalens-skjutfalt-ostersund/tilltradesforbud-dagsadalen-ostersund-v51-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8ba9f2c12c1e\"",
+  "andrad": "Mon, 14 Dec 2026 09:03:13 GMT",
+  "sha256": "77dd8008d6f312feb780bc5726405ba86e3f892e1a16be633517698887054a52",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/dagsadalens-skjutfalt-ostersund/tilltradesforbud-dagsadalen-ostersund-ve-1-2.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8ba9d3c2bc72\"",
+  "andrad": "Mon, 14 Dec 2026 09:02:21 GMT",
+  "sha256": "c79f1da508784595305ff834c36ef5da311b1213e9e1baa2b9864a7eb788649b",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/eksjo/info_jul_nyar_2026_eksjo_skjutfalt.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87c7d86d1a9f\"",
+  "andrad": "Wed, 09 Dec 2026 10:27:09 GMT",
+  "sha256": "8d760f72cc0f748e4f33c7990ffe22461e676f67669ad063df09e58c735997c9",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-10",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/eksjo/tilltradesforbud-eksjo-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bb1062face3\"",
+  "andrad": "Mon, 14 Dec 2026 09:53:52 GMT",
+  "sha256": "8d901842d5ed433db2697a59aaf69be0dc831923bd400c959920f7e69726149b",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-18T07:30:00",
+     "2027-01-21T19:30:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/eksjo/tilltradesforbud-eksjo-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8c73566fda61\"",
+  "andrad": "Tue, 15 Dec 2026 09:04:49 GMT",
+  "sha256": "565aa15a75f434a67789d471eb645f5d227e32ea1f0939f0cd0bca298eab0f4e",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-26T07:30:00",
+     "2027-01-29T16:30:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-25",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/enkoping/varningsmeddelande-enkoping-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd833804168d03\"",
+  "andrad": "Thu, 03 Dec 2026 15:07:30 GMT",
+  "sha256": "3b45192fd29050e6496aab7cdd1337ad40303b2e05f5666e725e3d985cf050b1",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-14T07:00:00",
+     "2026-12-14T22:00:00",
+     "Delområde A",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-14T07:00:00",
+     "2026-12-14T22:00:00",
+     "Delområde D",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-14T12:00:00",
+     "2026-12-14T17:00:00",
+     "Delområde C",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-14T12:00:00",
+     "2026-12-14T17:00:00",
+     "Delområde F",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T07:00:00",
+     "2026-12-15T17:00:00",
+     "Delområde E",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T07:00:00",
+     "2026-12-15T22:00:00",
+     "Delområde C",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T07:00:00",
+     "2026-12-15T22:00:00",
+     "Delområde F",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T12:00:00",
+     "2026-12-15T17:00:00",
+     "Delområde A",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T12:00:00",
+     "2026-12-15T17:00:00",
+     "Delområde D",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T07:00:00",
+     "2026-12-16T17:00:00",
+     "Delområde E",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-20T07:00:00",
+     "2026-12-20T22:00:00",
+     "Delområde L",
+     "farlig",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "enkoping"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/enkoping/varningsmeddelande-enkoping-v52-2026-tom-v702-2027-andringtryck-1.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8d3f023c5d56\"",
+  "andrad": "Wed, 16 Dec 2026 09:22:45 GMT",
+  "sha256": "fd945e83d2acbfe14280afa03c1b958eb3f6fc41c09f7e61a0169e910f93f4c8",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "enkoping"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/falun/tilltradesforbud-faluns-skjutfalt-v.649-v.653-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd71eafeaede62\"",
+  "andrad": "Wed, 11 Nov 2026 14:43:20 GMT",
+  "sha256": "0f3d38e93cdced464144b609b84816f31ff118c16b30523c2ca9df71479dc168",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-01T08:00:00",
+     "2026-12-07T09:00:00",
+     "A, c, d, h, e",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-10T08:00:00",
+     "2026-12-10T15:00:00",
+     "A, c",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/falun/tilltradesforbud-faluns-skjutfalt-v.701-v.704-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd71eb1a165a71\"",
+  "andrad": "Wed, 11 Nov 2026 14:44:06 GMT",
+  "sha256": "a820009b1767e44483ec438ba675a42214ac7fb21546274a9664741d70f5f81f",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/grytan/tilltradesforbud-grytan-v51-702-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd818952c5200c\"",
+  "andrad": "Tue, 01 Dec 2026 11:44:29 GMT",
+  "sha256": "7448ad3ee7cb1fbebc17a55b4cc0711df23519abc4223d27a6ad2cc120dc82dd",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/haro/skjutvarning-haro-skjutfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a3bceab864\"",
+  "andrad": "Tue, 01 Dec 2026 14:53:34 GMT",
+  "sha256": "fb1816216befec7731dcfe4f2b7c0df4e9f5ebd2a3f045e84163d6f480a61af7",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/haro/skjutvarning-haro-skjutfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbb8a816be0\"",
+  "andrad": "Mon, 14 Dec 2026 11:09:09 GMT",
+  "sha256": "35b919f88d632e181c0f0cbd7c330d9d7c7f676c2200e8792cf8ac3f1f394a83",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/haro/skjutvarning-haro-skjutfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc7f7f0b64\"",
+  "andrad": "Mon, 14 Dec 2026 11:16:00 GMT",
+  "sha256": "e59a5122b8865d9db1877b0769baf1a51b845e1ff862c440187383529dfb7cee",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/haro/skjutvarning-haro-skjutfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc7f7f0b60\"",
+  "andrad": "Mon, 14 Dec 2026 11:16:00 GMT",
+  "sha256": "6d2492e7a6c1f17a0b6a70e090377486c59653c9e157103fb8d2e34c58e338c0",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/husie/tilltradesforbud-husie-ovningsfalt-v49-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8650a38789cb\"",
+  "andrad": "Mon, 07 Dec 2026 13:41:19 GMT",
+  "sha256": "32be6f12823b4501c4944eb865e277ed47916ebe4e49698679878690b7313334",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-02T17:00:00",
+     "2026-12-02T22:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-06T07:00:00",
+     "2026-12-06T16:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-09T17:00:00",
+     "2026-12-09T22:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T17:00:00",
+     "2026-12-16T22:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-20T07:00:00",
+     "2026-12-20T16:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-23T17:00:00",
+     "2026-12-23T22:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-27T08:00:00",
+     "2026-12-27T16:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-30T17:00:00",
+     "2026-12-30T22:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/husie/tilltradesforbud-husie-ovningsfalt-v1-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8650ada801bd\"",
+  "andrad": "Mon, 07 Dec 2026 13:41:36 GMT",
+  "sha256": "289cb3ce85eb4fdf65e72da07873c88924bf549aa80ef607e932b151a0201258",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-03T08:00:00",
+     "2027-01-03T16:00:00",
+     "",
+     "farlig",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/harad/varningsmeddelande-harad-v51-2026-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8337db78d90a\"",
+  "andrad": "Thu, 03 Dec 2026 15:06:22 GMT",
+  "sha256": "80e9d83522d47a5891cd68b63295bd09e0ed5d0b5ec26829890c5270874d34cf",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/harnosands-och-skarsvikens-skjutfalt/skjutvarning-harnosand-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd86246c97d61a\"",
+  "andrad": "Mon, 07 Dec 2026 08:24:49 GMT",
+  "sha256": "e5d362cc07c65e2b31f8123141928a6b4ba8a6171d1513d2f440653e2a6ae1f6",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/harnosands-och-skarsvikens-skjutfalt/skjutvarning-harnosand-v52--53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862496e1355a\"",
+  "andrad": "Mon, 07 Dec 2026 08:26:00 GMT",
+  "sha256": "498c18dc5d7c17b62962cdb352dd7c273ae7d0d833adadf4d7fdc2a46e810dd9",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/harnosands-och-skarsvikens-skjutfalt/skjutvarning-harnosand-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862473244198\"",
+  "andrad": "Mon, 07 Dec 2026 08:25:00 GMT",
+  "sha256": "2b8e02350808ba627f611e4cb1f0ec79d767bfa81c64d8f245214425fc4fa366",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/harnosands-och-skarsvikens-skjutfalt/skjutvarning-harnosand-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862476b1d8ec\"",
+  "andrad": "Mon, 07 Dec 2026 08:25:06 GMT",
+  "sha256": "fe53ff9cb8bdd5844162322d72c9e597e6d9113caee49c8cbd5b210d1efef1cd",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kabusa/tilltradesforbud-kabusa-skjutfalt-december-2026-mars-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd75a21fd2dcf6\"",
+  "andrad": "Mon, 16 Nov 2026 08:11:47 GMT",
+  "sha256": "ae96d2590505b87c32bba980628a787b72307be3095e2d96f043aee9bfae2bec",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2027-03-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kalixfors-skjutfalt-kiruna/avlysning_kalixfors_v649-653.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b59da8ee930\"",
+  "andrad": "Mon, 23 Nov 2026 14:49:34 GMT",
+  "sha256": "769d54e8985757493aef3131c08095a832d14bb68d9fd4b8d279dd0427587e47",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-11-30",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kalixfors-skjutfalt-kiruna/avlysning_kalixfors_v701-702.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bcdb6a49396\"",
+  "andrad": "Mon, 14 Dec 2026 13:19:14 GMT",
+  "sha256": "1beea5fd7c42cfea4c151af591d3d01cf7934c05deba6d4b89fc6658d4698308",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kalixfors-skjutfalt-kiruna/avlysning_kalixfors_v703.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bcdc0ca7227\"",
+  "andrad": "Mon, 14 Dec 2026 13:19:31 GMT",
+  "sha256": "0835e98e20339c6f08954cda7ff868b586ce5f21c3e8e6b68d1203150443a6ba",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-24T08:00:00",
+     "2027-01-24T19:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kalixfors-skjutfalt-kiruna/avlysning_kalixfors_v704.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bcdcc1e66cd\"",
+  "andrad": "Mon, 14 Dec 2026 13:19:50 GMT",
+  "sha256": "a4f6ef7c4bf17a4b90ca9b42364790cf53c1288550bead97dd2d489e15012a9f",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-25",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/korso/tilltradesforbud_korso_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb614bf54381b\"",
+  "andrad": "Tue, 17 Mar 2026 13:48:34 GMT",
+  "sha256": "8f6265ca5b7dedf5d634b672e0a4dc0d060a955573c61eba3247da0d4d4c4600",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "Observera att permanent tillträdesförbud råder på markerade områden utom Korsökobben enligt tider nedan"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kosta/tilltradesforbud-kosta-v50-v01-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd861eba106a81\"",
+  "andrad": "Mon, 07 Dec 2026 07:44:02 GMT",
+  "sha256": "a9db713d4f83f511a7e2573e5eedd030314309d7411a5964e7566ee257399f87",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-07T08:00:00",
+     "2026-12-08T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-08T08:00:00",
+     "2026-12-09T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-09T08:00:00",
+     "2026-12-10T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-10T04:00:00",
+     "2026-12-10T09:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kosta/tilltradesforbud-kosta-v02-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd861ec69c0da1\"",
+  "andrad": "Mon, 07 Dec 2026 07:44:23 GMT",
+  "sha256": "68b5c7f372fd39ac70fe746a12f01bf15dc70ae7c128c6a3040284ec1a145f76",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T08:00:00",
+     "2027-01-13T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T08:00:00",
+     "2027-01-14T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T08:00:00",
+     "2027-01-14T18:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T09:00:00",
+     "2027-01-15T21:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-16T09:00:00",
+     "2027-01-16T21:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-17T00:00:00",
+     "2027-01-18T00:00:00",
+     "Stängt",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-18T09:00:00",
+     "2027-01-18T22:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T08:30:00",
+     "2027-01-20T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T08:30:00",
+     "2027-01-21T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T08:30:00",
+     "2027-01-22T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-22T09:00:00",
+     "2027-01-23T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-23T09:00:00",
+     "2027-01-24T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-24T09:00:00",
+     "2027-01-25T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/krak-och-nytorp/tilltradesforbud-karlsborg-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5c43778c0c\"",
+  "andrad": "Mon, 23 Nov 2026 15:06:49 GMT",
+  "sha256": "da52466fffd92821beea025a6065d0641adbf63e3eb07264c737949bb5af7fb1",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "karlsborg"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/krak-och-nytorp/tilltradesforbud-karlsborg-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5c496a6ceb\"",
+  "andrad": "Mon, 23 Nov 2026 15:06:59 GMT",
+  "sha256": "0dc56bdd919ee09083ddd8f8c409c25a593402f8d0a01e6dba2dc336a73682be",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "karlsborg"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/krak-och-nytorp/tilltradesforbud-karlsborg-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5c4e3116e9\"",
+  "andrad": "Mon, 23 Nov 2026 15:07:07 GMT",
+  "sha256": "a7ec2e1bed618fa683ae0a5f1b2718bf49659d46a6f42c642477d9c731d3028f",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "karlsborg"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/krak-och-nytorp/tilltradesforbud-karlsborg-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5a57b88c7d\"",
+  "andrad": "Mon, 23 Nov 2026 14:53:04 GMT",
+  "sha256": "e4b71736f1d1885944e19bf9c1ee7764bb4da78c960d21d486d522a30d7f45fa",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "karlsborg"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/krak-och-nytorp/tilltradesforbud-karlsborg-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5c51c46817\"",
+  "andrad": "Mon, 23 Nov 2026 15:07:13 GMT",
+  "sha256": "5d0f88b78e3cfac107f8452120929c20909a89d1d7e4c794807196ca16e23a77",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-13T11:30:00",
+     "2027-01-13T17:00:00",
+     "",
+     "forbud",
+     false,
+     "Kråks skjutfält"
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "karlsborg"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kungsangen/tilltradesforbud-kungsangen.v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a06e969a24\"",
+  "andrad": "Tue, 01 Dec 2026 14:29:54 GMT",
+  "sha256": "d27c4b5582a1e836c63aa6a2c201734a4730312d3ac17a1c6dbf1b064098f4db",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-15T09:00:00",
+     "2026-12-15T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T09:00:00",
+     "2026-12-16T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kungsangen/tilltradesforbud-kungsangen.v52-2026---v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a0806d099d\"",
+  "andrad": "Tue, 01 Dec 2026 14:30:24 GMT",
+  "sha256": "d97dca23937b80d4436871026d681dbc933fe81eee9ff8c626954e2c6b1c579b",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kungsangen/tilltradeforbud-kungsangen.v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8883e405e84c\"",
+  "andrad": "Thu, 10 Dec 2026 08:53:14 GMT",
+  "sha256": "0bbd0448a322f4cefc41aedec5f6244b9da993e2737e7a09883ce42bfffcf554",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T09:00:00",
+     "2027-01-12T17:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T09:00:00",
+     "2027-01-13T19:30:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T09:00:00",
+     "2027-01-14T19:30:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "inskannad"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/kungsangen/tilltradesforbud-kungsangen.v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd888bf03168c3\"",
+  "andrad": "Thu, 10 Dec 2026 09:50:50 GMT",
+  "sha256": "2b05bc1360c17ad6429aff263115dbaed7edc96a1aa93e937c67c7b295e4e6df",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-19T09:00:00",
+     "2027-01-19T17:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T09:00:00",
+     "2027-01-20T22:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T09:00:00",
+     "2027-01-21T22:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-22T09:00:00",
+     "2027-01-22T22:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-23T09:00:00",
+     "2027-01-23T17:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-24T10:00:00",
+     "2027-01-24T16:00:00",
+     "Enligt karta",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "inskannad"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/lomben-och-orrtrask-skjutfalt/juluppehall-lomben-orrtrask-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd76930493ac6c\"",
+  "andrad": "Tue, 17 Nov 2026 12:56:10 GMT",
+  "sha256": "943a671dac2b86057fe2cb1b429c3b504c8a06cf0a3488606aa51bf2335c3b22",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [
+    "slutdatumets år är fel i anslaget, rättat"
+   ],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/lomben-och-orrtrask-skjutfalt/tilltradesforbud-skjutvarning-lomben-v2-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83c296eef7ce\"",
+  "andrad": "Fri, 04 Dec 2026 07:39:27 GMT",
+  "sha256": "8ad816abd70b70d17c4ef7396461c7883e9fd886f205d60cb6abfa4ac6a20f5c",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/lomben-och-orrtrask-skjutfalt/tilltradesforbud-skjutvarning-lomben-v3-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83c29a834489\"",
+  "andrad": "Fri, 04 Dec 2026 07:39:33 GMT",
+  "sha256": "764d43c883d6731bc83b34471ddc61927d6a105944fc899580755a9ccf9eab53",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-22T22:00:00",
+     "1, 2, 3",
+     "forbud",
+     false,
+     "Lombens"
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/lomben-och-orrtrask-skjutfalt/tilltradesforbud-skjutvarning-lomben-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd83c29eaf2487\"",
+  "andrad": "Fri, 04 Dec 2026 07:39:40 GMT",
+  "sha256": "dff0eb96e63cbaa551087afbe13da4c0e63f23f26b0354b6ea1e0a561b9aaf3d",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-25",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/marma/tilltradesforbud-marma-v.651-v.702.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbe4218f198\"",
+  "andrad": "Mon, 14 Dec 2026 11:28:36 GMT",
+  "sha256": "c3b79de0bcba29f894a099751c5eb2a87db37fea538ae6bc8a982897e5c5e2e7",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/marma/tilltradesforbud-marma-v703-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbe5f4f2479\"",
+  "andrad": "Mon, 14 Dec 2026 11:29:25 GMT",
+  "sha256": "dcaf3f911b3ad7e0f19e34c0f141c1ce0fc59a6a3c6831b11f31b636a689af90",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-25T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/mellstens/tilltradesforbud_mellsten_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb614f6c78e7f\"",
+  "andrad": "Tue, 17 Mar 2026 13:50:07 GMT",
+  "sha256": "f7073b8070898c87e18706392d9896cb53ce50b2a63d87ff02e2991815183907",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "Observera att permanent tillträdesförbud råder på markerade områden utom Nåttaröhals enligt tider nedan"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/norra-asum/tilltradesforbud-norra-asum-ovningsfalt-december-2026-januari-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd75a26626afc7\"",
+  "andrad": "Mon, 16 Nov 2026 08:13:45 GMT",
+  "sha256": "d1da100e8ece3a54b8bd56473f73c9f8b5c26637114e7c5feacd4c93b580ab7f",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-07T10:00:00",
+     "2026-12-09T10:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T10:00:00",
+     "2027-02-01T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/nyarsasen/skjutvarning-nyarsasen-v51-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbe0b4330e9\"",
+  "andrad": "Mon, 14 Dec 2026 11:27:04 GMT",
+  "sha256": "ea0a073a3760188d99ba57e8a68c32ad6cc89f28cd3efd8e103331e4e17a7de4",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-22"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "Det råder ständigt tillträdesförbud på skjutfältet enligt skyddslagen (2010:305)"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/prasttomta/tilltradesforbud-prasttomta-v651-702.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd894ba84bff0b\"",
+  "andrad": "Fri, 11 Dec 2026 08:43:13 GMT",
+  "sha256": "eab7e81b738b071ca88ef7254d13ea85cbfff73ee501740549f33349c6581051",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-10",
+     "2027-01-14"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [
+    "För område 11 råder tillträdesförbud oavsett det genomförs skjutningar eller inte"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/prasttomta/tilltradesforbud-prasttomta-v702-from-fre--2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd896ecffe538c\"",
+  "andrad": "Fri, 11 Dec 2026 12:54:52 GMT",
+  "sha256": "e78f52c2de68e71372da600277a5f2c3bba2536e2412f199c1a51df8de3afc3c",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-15T14:00:00",
+     "2027-01-16T00:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-16T09:00:00",
+     "2027-01-16T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-17T09:00:00",
+     "2027-01-17T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "För område 11 råder tillträdesförbud oavsett det genomförs skjutningar eller inte"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/prasttomta/tilltradesforbud-prasttomta-v703-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd896e7eee2400\"",
+  "andrad": "Fri, 11 Dec 2026 12:52:36 GMT",
+  "sha256": "50b703939799af0a888ed05c3498a6fb9e67b388e4604691357c400de6491e75",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-18T09:00:00",
+     "2027-01-18T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T09:00:00",
+     "2027-01-19T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T09:00:00",
+     "2027-01-20T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T09:00:00",
+     "2027-01-21T17:00:00",
+     "2, 3, 4, 5, 6, 7, 8, 9, 10",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "För område 11 råder tillträdesförbud oavsett det genomförs skjutningar eller inte"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/ravlunda/tilltradesforbud-ravlunda-skjutfalt-december-2026-januari-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd75a2f5cc0f04\"",
+  "andrad": "Mon, 16 Nov 2026 08:17:46 GMT",
+  "sha256": "a0cdd6658065c1adeb632450200839da143ea634f7489c46acb3d2a9a35d9157",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-07T09:00:00",
+     "2026-12-07T16:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-18T14:00:00",
+     "2027-01-26T12:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T09:00:00",
+     "2027-01-19T16:00:00",
+     "Till havs, 12 500 m från stranden",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T09:00:00",
+     "2027-01-20T22:00:00",
+     "Till havs, 12 500 m från stranden",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T09:00:00",
+     "2027-01-21T22:00:00",
+     "Till havs, 12 500 m från stranden",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-22T09:00:00",
+     "2027-01-22T16:00:00",
+     "Till havs, 12 500 m från stranden",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-23T09:00:00",
+     "2027-01-23T16:00:00",
+     "Till havs, 12 500 m från stranden",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T09:00:00",
+     "2027-01-25T16:00:00",
+     "Till havs, 22 000 m från stranden",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/remmene/tilltradesforbud-remmene-vecka647-till-651-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd864f42add7da\"",
+  "andrad": "Mon, 07 Dec 2026 13:31:27 GMT",
+  "sha256": "4f40b4d2820e6a4e566a51bc46bf372506fd9caa90a5f0c1bcbe8fca48bf8399",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-11-30T10:00:00",
+     "2026-12-02T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-02T00:00:00",
+     "2026-12-03T00:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-03T00:00:00",
+     "2026-12-04T13:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-07T10:00:00",
+     "2026-12-11T13:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-14T10:00:00",
+     "2026-12-15T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-11-16",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/remmene/tilltradesforbud-remmene-vecka651-till-704-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd864f64a35bea\"",
+  "andrad": "Mon, 07 Dec 2026 13:32:24 GMT",
+  "sha256": "692ca897b389e7d1b75cb3cd88dd36a2b91a1b049db5e7be9ac23b6a04af6e00",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-14T09:00:00",
+     "2026-12-15T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T08:00:00",
+     "2027-01-27T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-27T00:00:00",
+     "2027-01-28T00:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-28T00:00:00",
+     "2027-01-29T11:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/revingehed/andring-1-tilltradesforbud-revingehed-ovningsfalt-v49-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd824a1acefdb1\"",
+  "andrad": "Wed, 02 Dec 2026 10:44:28 GMT",
+  "sha256": "55827bde199f66d5ea402f6e7f19ac53be1786e86b4022743870e4f6bf69931d",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-01T00:00:00",
+     "2026-12-03T00:00:00",
+     "B1–B4",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-01T00:00:00",
+     "2026-12-04T00:00:00",
+     "A4–A7, A9–A14, C1–C5",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-04T00:00:00",
+     "2026-12-07T00:00:00",
+     "A9–A14, C2–C3, C5",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-09T07:30:00",
+     "2026-12-09T11:30:00",
+     "A8",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T07:30:00",
+     "2026-12-16T11:30:00",
+     "A8",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-17T08:00:00",
+     "2026-12-17T16:00:00",
+     "A12",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2026-12-18T08:00:00",
+     "2026-12-18T16:00:00",
+     "A12",
+     "farlig",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-11-30",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [
+    "texten och filnamnet anger olika period; datumen i tabellen ger 2026-11-30–2027-01-03"
+   ],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/revingehed/andring-1-tilltradesforbud-revingehed-ovningsfalt-v1-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8c7979986d57\"",
+  "andrad": "Tue, 15 Dec 2026 09:48:45 GMT",
+  "sha256": "4cde6e8057bfc05190a51e6cdd89c98e2f1c4f6b2e692a651116b4f7821099f7",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-03T08:00:00",
+     "2027-01-03T17:00:00",
+     "A13",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-03T08:00:00",
+     "2027-01-03T17:00:00",
+     "B2–B4",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-06T08:00:00",
+     "2027-01-06T17:00:00",
+     "A8, A9",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-07T08:00:00",
+     "2027-01-07T17:00:00",
+     "A3, A5, A8, A12",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-08T08:00:00",
+     "2027-01-08T17:00:00",
+     "A12",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T07:00:00",
+     "2027-01-12T20:00:00",
+     "A14",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T07:00:00",
+     "2027-01-14T20:00:00",
+     "B1–B4",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T07:00:00",
+     "2027-01-13T17:00:00",
+     "A8, A14",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T07:00:00",
+     "2027-01-14T20:00:00",
+     "A5, A8, A10–11, A14",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T00:00:00",
+     "2027-01-20T00:00:00",
+     "A5–A7, A9–A14, C1–C2",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T07:00:00",
+     "2027-01-21T20:00:00",
+     "B1–B4",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T00:00:00",
+     "2027-01-21T00:00:00",
+     "A5–A8, A9–A14, C1–C2",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T00:00:00",
+     "2027-01-22T00:00:00",
+     "A5–A7, A9–A14, C1–C2",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-22T00:00:00",
+     "2027-01-23T00:00:00",
+     "A5–A7, A9",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T00:00:00",
+     "2027-01-30T00:00:00",
+     "B1–B4",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-26T07:00:00",
+     "2027-01-26T20:00:00",
+     "A5–A6, A8, A10–A14, C1–C2",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-27T07:00:00",
+     "2027-01-27T20:00:00",
+     "A5–A6, A8, A10–A14",
+     "farlig",
+     false,
+     ""
+    ],
+    [
+     "2027-01-28T07:00:00",
+     "2027-01-28T20:00:00",
+     "A4, A5–A8, A10–A14, C1–C5",
+     "farlig",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/ringenas/skjutvarning-ringenas-v51-2026-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd870ee60e7732\"",
+  "andrad": "Tue, 08 Dec 2026 12:23:15 GMT",
+  "sha256": "130e329c6457fe0b761a686279435b484f4754f594de6b4f529ec67649b63fd5",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-19"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [
+    "Det råder ständigt tillträdesförbud på skjutfältet(landområdet)"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rinkaby/tilltradesforbud-pansarovningsfaltet-rinkaby-december-2026-januari-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd75a2bdc4f852\"",
+  "andrad": "Mon, 16 Nov 2026 08:16:12 GMT",
+  "sha256": "0435dd54aae11a34b4f750a74d24e7c1298e804ceca109f47c19297e6c4014f0",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-07T10:00:00",
+     "2026-12-14T10:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T10:00:00",
+     "2027-01-31T10:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [
+    "veckodagen stämmer inte med 2027-01-31 i anslaget, datumet används"
+   ],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rinkaby/tilltradesforbud-rinkaby-skjutfalt-december-2026-januari-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd75a3388e1121\"",
+  "andrad": "Mon, 16 Nov 2026 08:19:38 GMT",
+  "sha256": "25c86520bc09f276354ae8312718831c8d85ab982a128eeeaf8dfdf9165401ae",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/romeleklint/tilltradesforbud-romeleklint-ovningsfalt-v49-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7767602e6aad\"",
+  "andrad": "Wed, 18 Nov 2026 14:16:17 GMT",
+  "sha256": "1178ce2b0d3207cf19accfaa5765bfa4b66a12c8b98ff0d27c18938985318fa0",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/romeleklint/tilltradesforbud-romeleklint-ovningsfalt-v1-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd864ed16a4a93\"",
+  "andrad": "Mon, 07 Dec 2026 13:28:17 GMT",
+  "sha256": "54f28974b9519c239a62c8b06019e32bcb12765ab515c0cfacd7b34373d041a7",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rosenholm/skjutvarning-rosenholm-ovningsfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a3fae7a5d2\"",
+  "andrad": "Tue, 01 Dec 2026 14:55:18 GMT",
+  "sha256": "d3cdc49d11a7493bac2bf85705b260a1e898293ee4afe02194f2e14cfc631903",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rosenholm/skjutvarning-rosenholm-ovningsfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbbe2238ed2\"",
+  "andrad": "Mon, 14 Dec 2026 11:11:36 GMT",
+  "sha256": "083ce151a7118ce257afd1b573a38b36efd4146c2fc6d57f79eda344f3131e0f",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rosenholm/skjutvarning-rosenholm-ovningsfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc2adbf7d2\"",
+  "andrad": "Mon, 14 Dec 2026 11:13:38 GMT",
+  "sha256": "6407352f67589f8df4cbba16d35288fe6281bd7b6ba07fbee83333eac0d9ce56",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/rosenholm/skjutvarning-rosenholm-ovningsfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc2b705dad\"",
+  "andrad": "Mon, 14 Dec 2026 11:13:39 GMT",
+  "sha256": "e8fd6dab4a79428be5225896992efb34a171e5aef376915a532b916708f9affe",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-19T07:00:00",
+     "2027-01-20T17:00:00",
+     "9, 10, 12–15",
+     "ovning",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/roten/tilltradesforbud_roten_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb61505ae6835\"",
+  "andrad": "Tue, 17 Mar 2026 13:50:32 GMT",
+  "sha256": "6d3b4798e4d08dced52132ef621be1f0bb54285179b7e831f04ade1644107e26",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/sisjon/tilltradesforbud-sisjon-december-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd896cbce84f8b\"",
+  "andrad": "Fri, 11 Dec 2026 12:40:01 GMT",
+  "sha256": "d8623ca5beb43804a70d090c9b6a6e9b561595b27c415d28b08007c0efb9e650",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-01T07:00:00",
+     "2026-12-01T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-09T07:00:00",
+     "2026-12-09T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/sisjon/tilltradesforbud-sisjon-januari-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd896cab0af1b6\"",
+  "andrad": "Fri, 11 Dec 2026 12:39:31 GMT",
+  "sha256": "1b063313651409fb023a6163053d0fb8e7938b84690abc56e00f295903f0bcf2",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-11T07:00:00",
+     "2027-01-11T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-12T07:00:00",
+     "2027-01-12T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T07:00:00",
+     "2027-01-13T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-14T07:00:00",
+     "2027-01-14T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-15T07:00:00",
+     "2027-01-15T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-18T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-19T07:00:00",
+     "2027-01-19T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T07:00:00",
+     "2027-01-20T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T07:00:00",
+     "2027-01-21T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-22T07:00:00",
+     "2027-01-22T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-25T07:00:00",
+     "2027-01-25T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-26T07:00:00",
+     "2027-01-26T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-27T07:00:00",
+     "2027-01-27T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-28T07:00:00",
+     "2027-01-28T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-29T07:00:00",
+     "2027-01-29T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-30T09:00:00",
+     "2027-01-30T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-31T09:00:00",
+     "2027-01-31T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/skogstibble/varningsmeddelande-skogstibble-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd816c0b7a9b18\"",
+  "andrad": "Tue, 01 Dec 2026 08:14:54 GMT",
+  "sha256": "3a9a55dd51ddeb88646dcab5d8a9086494b9cb9f6969323698d575fc1811185a",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-15T09:00:00",
+     "2026-12-15T16:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T09:00:00",
+     "2026-12-16T16:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-17T09:00:00",
+     "2026-12-17T16:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/skogstibble/varningsmeddelande-skogstibble-v52-02-2026-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd816c39f8e76f\"",
+  "andrad": "Tue, 01 Dec 2026 08:16:12 GMT",
+  "sha256": "e5b4c328709ccd9c828d9aeb9387d7665efc09d27d12988f8dd1faf76e46dfc7",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/skovde/tilltradesforbud-skovde-v51-03-2026-2027-6v.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd89429d3b2a85\"",
+  "andrad": "Fri, 11 Dec 2026 07:38:29 GMT",
+  "sha256": "99591a8ca7a14aa387d7bb12648673410b168de9222e5e03bd99ba21ec1171a1",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T07:00:00",
+     "2027-01-13T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-13T07:00:00",
+     "2027-01-15T07:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-22T12:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/stabbo/tilltradesforbud_stabbo_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb6152676e057\"",
+  "andrad": "Tue, 17 Mar 2026 13:51:27 GMT",
+  "sha256": "a386706ac86aa86baeee84655da764ed2694eab6a3c417fe81d26d991c3bcdd3",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/sagebacken/tilltradesforbud_sagebacken_v48-51_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd71e62baad1ad\"",
+  "andrad": "Wed, 11 Nov 2026 14:08:48 GMT",
+  "sha256": "db6227e31435fcb7b60281761db317a1cb86ff12dcc964c82bcd1773f8a60d04",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-11-23T07:00:00",
+     "2026-11-23T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-11-24T07:00:00",
+     "2026-11-24T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-11-25T07:00:00",
+     "2026-11-25T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-11-26T07:00:00",
+     "2026-11-26T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-11-27T07:00:00",
+     "2026-11-27T22:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-11-28T08:00:00",
+     "2026-11-28T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-11-29T08:00:00",
+     "2026-11-29T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-11-30T07:00:00",
+     "2026-11-30T22:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-01T07:00:00",
+     "2026-12-01T22:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-02T07:00:00",
+     "2026-12-02T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-03T07:00:00",
+     "2026-12-03T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-04T07:00:00",
+     "2026-12-04T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-05T08:00:00",
+     "2026-12-05T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-06T08:00:00",
+     "2026-12-06T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2026-12-07T07:00:00",
+     "2026-12-07T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-08T07:00:00",
+     "2026-12-08T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-09T07:00:00",
+     "2026-12-09T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-10T07:00:00",
+     "2026-12-10T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-14T07:00:00",
+     "2026-12-14T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T07:00:00",
+     "2026-12-15T22:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-16T07:00:00",
+     "2026-12-16T22:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-17T07:00:00",
+     "2026-12-17T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-11-23",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/sagebacken/tilltradesforbud-sagebacken-v3-4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8622df0a3bdc\"",
+  "andrad": "Mon, 07 Dec 2026 08:13:42 GMT",
+  "sha256": "6d3bd9c74e10bc1a0ca8a5e3436c3f7f0cd56e4204f3a8d037e3918096f39491",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-18T07:00:00",
+     "2027-01-18T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-19T07:00:00",
+     "2027-01-19T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-20T07:00:00",
+     "2027-01-20T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-21T07:00:00",
+     "2027-01-21T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-22T07:00:00",
+     "2027-01-22T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-25T07:00:00",
+     "2027-01-25T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-26T07:00:00",
+     "2027-01-26T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-27T07:00:00",
+     "2027-01-27T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-28T07:00:00",
+     "2027-01-28T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ],
+    [
+     "2027-01-29T07:00:00",
+     "2027-01-29T17:00:00",
+     "",
+     "forbud",
+     true,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/soderarm/tilltradesforbud_soderarm_v01-v53_2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dcb61516f4a769\"",
+  "andrad": "Tue, 17 Mar 2026 13:51:01 GMT",
+  "sha256": "c01e69987b41e7d06098b13709d47830a6f86a2e8aed189af669c4b8852f6f5c",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-01-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjurko/skjutvarning-tjurko-ovnings-och-skjutfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a3e277ae6b\"",
+  "andrad": "Tue, 01 Dec 2026 14:54:37 GMT",
+  "sha256": "94b59f01f85ea72695d57ecccbed8a62ee21e253444a81be00205b6e94c9f57d",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-14T07:00:00",
+     "2026-12-14T17:00:00",
+     "Skjutfält, övningsområde",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjurko/skjutvarning-tjurko-ovnings-och-skjutfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbbbef52c1f\"",
+  "andrad": "Mon, 14 Dec 2026 11:10:37 GMT",
+  "sha256": "aca7a264ca3876868c5b803602e6d6322a6270be35c4763722f013d523bcf797",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjurko/skjutvarning-tjurko-ovnings-och-skjutfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc991c4724\"",
+  "andrad": "Mon, 14 Dec 2026 11:16:43 GMT",
+  "sha256": "ee1dc706ce0fec45ba57387ee1dc55254ccfdb6efdfb30b60479da025e916dcf",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjurko/skjutvarning-tjurko-ovnings-och-skjutfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbc991c4724\"",
+  "andrad": "Mon, 14 Dec 2026 11:16:43 GMT",
+  "sha256": "3a5c46aa9df2e96cb7790cd96726fb8ed23c095dd89ed05205e80dcae6772f43",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-stormyran-v48-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd767aad88e898\"",
+  "andrad": "Tue, 17 Nov 2026 10:01:56 GMT",
+  "sha256": "369e6c1fe2b8c8223af9e5f85e6a8e3c8e4c8b2bede8b197e1dd5882e98b5e3b",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-11-23",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-tjarnmyran-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862adc19965e\"",
+  "andrad": "Mon, 07 Dec 2026 09:10:53 GMT",
+  "sha256": "1352e3848292bd5bc7c8e48f6b44bb79bd9e80bd3835e5d5bc8a643268bdd36c",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-tjarnmyran-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862bade84a0b\"",
+  "andrad": "Mon, 07 Dec 2026 09:16:45 GMT",
+  "sha256": "b1ee1ec69782819523301319d421e59c3dae644277995e6661b987265d495f57",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-stormyran-v53-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862ba4f803ca\"",
+  "andrad": "Mon, 07 Dec 2026 09:16:30 GMT",
+  "sha256": "ad4b2b4e03b11c736595b7ac519be20e5674344daa87f43e949b0d135f7ad638",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-tjarnmyran-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862adf04540e\"",
+  "andrad": "Mon, 07 Dec 2026 09:10:58 GMT",
+  "sha256": "aab9897b46f35e87d02c0f890cf01f3707f50ff7c04b6cc1bb25437b4c5c6f03",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tjarnmyran/tilltradesforbud-tjarnmyran-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862ae0d258ab\"",
+  "andrad": "Mon, 07 Dec 2026 09:11:01 GMT",
+  "sha256": "53f012b0b7052e74def8453bf58ac214c9217d432aa12d187e76e34a585b6fbf",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tofta/tilltradesforbud_tofta_v50_2026-v9_2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8722c5eb9f1b\"",
+  "andrad": "Tue, 08 Dec 2026 14:45:31 GMT",
+  "sha256": "15a1b2e4c801917cbb64a7d733bc3e1860e5dbe949467cab1374d8ad1768a941",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-11T07:00:00",
+     "2027-01-29T17:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-02-01T07:00:00",
+     "2027-02-12T09:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-02-15T07:00:00",
+     "2027-03-01T09:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-09",
+     "2027-03-01"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "gotland"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/torhamn/skjutvarning-torhamn-skjutfalt-v50-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd81a3946292aa\"",
+  "andrad": "Tue, 01 Dec 2026 14:52:26 GMT",
+  "sha256": "9afdd232c2ac217017106bc7632f42028230b5390e88d623b8e032bfa355915e",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-07T07:00:00",
+     "2026-12-07T17:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-08T07:00:00",
+     "2026-12-08T22:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-15T07:00:00",
+     "2026-12-16T22:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/torhamn/skjutvarning-torhamn-skjutfalt-v52-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bba7ab579f7\"",
+  "andrad": "Mon, 14 Dec 2026 11:01:33 GMT",
+  "sha256": "a666c43fbf10b414a2a912d0ddae23cd2e713bbb5f5469bd7922a5073eef14d4",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/torhamn/skjutvarning-torhamn-skjutfalt-v01-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbcba7d56f7\"",
+  "andrad": "Mon, 14 Dec 2026 11:17:39 GMT",
+  "sha256": "45f0a2bd2dcfb63bae2d9fdcbc33a585e3fb4acb63ef2b6413fb0f47043a2576",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/torhamn/skjutvarning-torhamn-skjutfalt-v03-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8bbcb9e49346\"",
+  "andrad": "Mon, 14 Dec 2026 11:17:38 GMT",
+  "sha256": "e4a604ccfa834ec9fd842f126ae57084ea3e48db9aae06a1b0e8b1a56f2acea1",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-19T07:00:00",
+     "2027-01-19T17:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-20T07:00:00",
+     "2027-01-20T22:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-21T07:00:00",
+     "2027-01-21T22:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-26T07:00:00",
+     "2027-01-26T17:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-27T07:00:00",
+     "2027-01-27T17:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2027-01-28T07:00:00",
+     "2027-01-28T17:00:00",
+     "Omr C",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/trelge-skjutfalt/tilltradesforbud_trelge_v49_2026-v06_2027_andring_4.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd819a0630fd6a\"",
+  "andrad": "Tue, 01 Dec 2026 13:44:02 GMT",
+  "sha256": "aa9f328161c5edb972136ec0da095b4070ede41b6b335029867b1f361d13ba09",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-11-30",
+     "2027-02-14"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "gotland"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tame/tilltradesforbud-tame-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7016fef5322b\"",
+  "andrad": "Mon, 09 Nov 2026 06:53:16 GMT",
+  "sha256": "64d1d82189c533a44a533758e699003f587cc564df265fa56977f2ed73ef12ea",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tame/tilltradesforbud-tame-v52-2026---v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd887c6bfd24c7\"",
+  "andrad": "Thu, 10 Dec 2026 07:59:46 GMT",
+  "sha256": "30206dd21414c763379108631e5ce9f387243b99d90c30c4be6b322982033ad9",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tame/tilltradesforbud-tame-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd887c73ba8daa\"",
+  "andrad": "Thu, 10 Dec 2026 07:59:59 GMT",
+  "sha256": "e6f878ab770d15f43d7ffcfbc007bfa1517415812d0c5854f2f6664d9cc41f5a",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tame/tilltradesforbud-tame-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd887c774e14a5\"",
+  "andrad": "Thu, 10 Dec 2026 08:00:05 GMT",
+  "sha256": "7a61aa044350fd0a4bd4a0485372c7c19a3d2892a305fe4897a457548f9a496a",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/tame/tilltradesforbud-tame-v04-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd887c7d442300\"",
+  "andrad": "Thu, 10 Dec 2026 08:00:15 GMT",
+  "sha256": "22a2648811a1225e9826eeaad4d22534b0740574842f23e214806df7cbb0cd47",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-25T07:00:00",
+     "2027-01-29T13:00:00",
+     "A, B, 1–8",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-25",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v51-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87cfc3939115\"",
+  "andrad": "Wed, 09 Dec 2026 11:23:50 GMT",
+  "sha256": "d2691bf22ec7da8da7a8a62c9b4f55a443494e72bd002f71e3071510aa462c56",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-14T00:00:00",
+     "2026-12-14T08:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2026-12-20"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v52-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87c974e3381e\"",
+  "andrad": "Wed, 09 Dec 2026 10:38:41 GMT",
+  "sha256": "beba4f8999a346d7e94f36910817d57ade59c4906dbbf2087cd403c55c133451",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-21",
+     "2026-12-27"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87c977415e4f\"",
+  "andrad": "Wed, 09 Dec 2026 10:38:45 GMT",
+  "sha256": "c11e3e81464269b33999180980b70d153d7051da8902bc73f6465931f81e5e51",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-28",
+     "2027-01-03"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87c979a7f73c\"",
+  "andrad": "Wed, 09 Dec 2026 10:38:49 GMT",
+  "sha256": "23471ba349df4ff8c59fdd3fef34d31d1fa8a04c993a3fc587ecfdc5a9a116e4",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-04",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd87c97b6db06e\"",
+  "andrad": "Wed, 09 Dec 2026 10:38:52 GMT",
+  "sha256": "7c7a93c3a6e106dc48a82b2cc35b277dbef5696c019d0329aa7eab6db2d7cdd2",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/umea/tilltradesforbud-umea-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8d5528f42621\"",
+  "andrad": "Wed, 16 Dec 2026 12:01:19 GMT",
+  "sha256": "c76896a271d16277019dc2836f9505cac598ad203ce459091b37b2c704d2b697",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-19T08:00:00",
+     "2027-01-25T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2027-01-18",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/uto/tilltradesforbud-uto-v50-2026-v03-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7d7e2d476cd4\"",
+  "andrad": "Thu, 26 Nov 2026 08:14:37 GMT",
+  "sha256": "5c3f1578fa428374543df8868c790ab29629640bb319e3ae7358e0d3a4b74f22",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-07",
+     "2027-01-24"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/veckholm/varningsmeddelande-veckholm-v51-2026-tom-v702-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd8318238db259\"",
+  "andrad": "Thu, 03 Dec 2026 11:19:19 GMT",
+  "sha256": "2860f7b92def99aacf9ea9612c67d70c03b0628f52ba536e628c6cfcecd31c81",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/villingsberg/tilltradesforbud-villingsberg-v51-52-53-2026-01-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd826a99d15ac7\"",
+  "andrad": "Wed, 02 Dec 2026 14:37:05 GMT",
+  "sha256": "cf5cd991393d2bd8e1958120cf98ddb1f3d714a572c55195ae5857b4611a1ded",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-10"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [
+    "Permanent tillträdesförbud råder mellan kl 0000-2400 under årets alla dagar i nedan angivna delområden på Villingsbergs skjutfält"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/villingsberg/tilltradesforbud-villingsberg-v02-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd862bf9930153\"",
+  "andrad": "Mon, 07 Dec 2026 09:18:52 GMT",
+  "sha256": "1956e513fa97107f4bb667f98242c9691c4ca3694abdfc9c31c6a8c270472325",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-11",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [
+    "Permanent tillträdesförbud råder mellan kl 0000-2400 under årets alla dagar i nedan angivna delområden på Villingsbergs skjutfält"
+   ],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/vaddo/tilltradesforbud-vaddo-v50-2026--v2-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd870f591a65c1\"",
+  "andrad": "Tue, 08 Dec 2026 12:26:28 GMT",
+  "sha256": "9bf47f5fd1dc22d990a912f309cbcbb07d0ed3d1299167cbc4fde668145fa3f0",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2026-12-09",
+     "2027-01-15"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/vallinge/tilltradesforbud-vallinge-v51-v02.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd86579cac9def\"",
+  "andrad": "Mon, 07 Dec 2026 14:31:14 GMT",
+  "sha256": "abadf8c6a0bbefa172a3938addf9bc8de8b1dcd60fafef99e055a4232c59fac4",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2027-01-12T09:00:00",
+     "2027-01-12T15:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-14",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/alvdalen/tilltradesforbud-alvdalen-v48-02-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd7b5beaa59f16\"",
+  "andrad": "Mon, 23 Nov 2026 15:04:20 GMT",
+  "sha256": "50c840c094833075c6d7287f9d1a991d672f7af138d2feffda6a8c27589acb52",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-11-23T00:00:00",
+     "2026-11-27T12:30:00",
+     "1–10",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-03T12:30:00",
+     "2026-12-08T12:30:00",
+     "2–9",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-11-23",
+     "2027-01-17"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "alvdalen"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/onnarp/tilltradesforbud-onnarp-ovningsfalt-v49-53-2026.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd776d5c04b0c2\"",
+  "andrad": "Wed, 18 Nov 2026 14:59:07 GMT",
+  "sha256": "aab7bc3dfdef9117516400ed3df525160bd95687473aea29eca919d8e837f0a2",
+  "tolkning": {
+   "avlysningar": [
+    [
+     "2026-12-01T00:00:00",
+     "2026-12-06T00:00:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ],
+    [
+     "2026-12-12T09:00:00",
+     "2026-12-12T16:30:00",
+     "",
+     "forbud",
+     false,
+     ""
+    ]
+   ],
+   "perioder": [
+    [
+     "2026-12-01",
+     "2026-12-31"
+    ]
+   ],
+   "fritt": false,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ },
+ "/globalassets/04-regler-och-tillstand/skjutfalt-och-forbud/onnarp/tilltradesforbud-onnarp-ovningsfalt-v1-v4-2027.pdf": {
+  "version": "424f40303220",
+  "etag": "\"1dd864e7b96e3e6\"",
+  "andrad": "Mon, 07 Dec 2026 13:25:53 GMT",
+  "sha256": "566a9b3e2ce773677f13a39de34c545dceab08ffa2ddacb294dec51ae321d34a",
+  "tolkning": {
+   "avlysningar": [],
+   "perioder": [
+    [
+     "2027-01-01",
+     "2027-01-31"
+    ]
+   ],
+   "fritt": true,
+   "permanent": [],
+   "anmarkningar": [],
+   "status": "tolkad",
+   "mall": "tabell"
+  }
+ }
+}

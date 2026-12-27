@@ -1,0 +1,65 @@
+# Hämtar Försvarsmaktens avlysningar varje timme på dagen och sparar datafilerna som appen läser.
+# Det här repot är öppet, så körningarna är gratis.
+name: Hämta avlysningar
+
+on:
+  schedule:
+    # Varje timme 04–20 UTC. GitHub hoppar över en del körningar, därför så många.
+    - cron: '23 4-20 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['hamtare/**', '.github/workflows/hamta.yml']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: hamta
+
+jobs:
+  hamta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: hamtare/pyproject.toml
+      - name: Textigenkänning för inskannade anslag
+        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-swe
+      - run: pip install -q ./hamtare
+
+      - name: Hämta och tolka
+        run: |
+          mkdir ut
+          cp rapport/cache.json ut/ || true   # det som redan är läst hämtas inte om
+          skjutfalt hamta ut
+
+      - name: Spara datafilerna
+        run: |
+          cp ut/avlysningar.json ut/granser.json .
+          cp ut/cache.json ut/RAPPORT.md rapport/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add avlysningar.json granser.json rapport
+          git commit -q -m "Avlysningar $(TZ=Europe/Stockholm date '+%F %H:%M')"
+          git push -q || { git pull -q --rebase && git push -q; }   # om ny kod hann läggas in under tiden
+          cat rapport/RAPPORT.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Säg till om något anslag inte gick att läsa
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITEL: Anslag som behöver ses över
+        run: |
+          nr=$(gh issue list --state open --search "in:title \"$TITEL\"" --json number,title --jq ".[] | select(.title==\"$TITEL\") | .number" | head -1)
+          sed -n '/^## Behöver ses över/,/^## Nätfel/p' ut/RAPPORT.md | grep '^- ' > behov.md || true
+          if [ -s behov.md ]; then
+            { echo "Appen visar \"uppgift saknas\" och länkar till originalet för de här anslagen, så inget visas fel."; echo; cat behov.md; } > text.md
+            if [ -z "$nr" ]; then gh issue create --title "$TITEL" --body-file text.md
+            elif ! diff -q <(gh issue view "$nr" --json body --jq .body | grep '^- ') behov.md >/dev/null; then gh issue edit "$nr" --body-file text.md; fi
+          elif [ -n "$nr" ]; then
+            gh issue close "$nr" --comment "Allt går att läsa igen."
+          fi
